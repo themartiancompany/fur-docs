@@ -69,11 +69,13 @@ build-doc:
 
 	mkdir \
 	  -p \
-	  "build"
-	sed \
-	  "s/insert.version.here/$(_VERSION)/g" \
-	  "variables.rst" > \
-	  "build/variables.rst"; \
+	  "build"; \
+	if [[ -e "variables.rst" ]]; then \
+	  sed \
+	    "s/insert.version.here/$(_VERSION)/g" \
+	    "variables.rst" > \
+	    "build/variables.rst"; \
+	fi; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "true" ]]; then \
