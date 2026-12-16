@@ -21,10 +21,33 @@
 
 ### Fur documentation
 
-Here follows an index for the Fur documentation.
+Here follows an index for the
+Fallback User Repository (fur)
+documentation.
 
 - [Mirror types](
     MirrorTypes.md)
+
+- [Program manuals](
+    https://fur.man.humaninstrumentalityproject.org)
+
+- [Program manuals](
+    https://fur.man.humaninstrumentalityproject.org)
+
+### See also
+
+- [Ur documentation](
+    https://ur.docs.humaninstrumentalityproject.org)
+
+  The Fallback User Repository is Ur user repository
+  binary fallback.
+
+- [Git\* User Repository (`gur`) documentation](
+    https://ur.docs.humaninstrumentalityproject.org)
+
+  The `fur` program uses the `gur` program to
+  retrieve packages from Github and Gitlab
+  online builders.
 
 The documentation is released under the terms of the
 GNU Affero General Public License version 3.
