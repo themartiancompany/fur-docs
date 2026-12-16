@@ -82,10 +82,12 @@ build-doc:
 	  _HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
 	  _DATA_HTTP_URL="$(_GHPAGES_DATA_HTTP_URL)"; \
 	fi; \
-	sed \
-	  "s|insert.domain.here|$${_HTTP_URL}|g" \
-	  -i \
-	  "build/variables.rst"; \
+	if [[ -e "variables.rst" ]]; then \
+	  sed \
+	    "s|insert.domain.here|$${_HTTP_URL}|g" \
+	    -i \
+	    "build/variables.rst"; \
+	fi; \
 	sed \
 	  "s|insert.data.domain.here|$${_DATA_HTTP_URL}|g" \
 	  -i \
