@@ -22,7 +22,9 @@
 ### Fur documentation
 
 Here follows an index for the
-Fallback User Repository (fur)
+[Fallback User Repository](
+  https://fur.humaninstrumentalityproject.org)
+(`fur`)
 documentation.
 
 - [Mirror types](
