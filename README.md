@@ -33,8 +33,6 @@ documentation.
 - [Program manuals](
     https://fur.man.humaninstrumentalityproject.org)
 
-- [Program manuals](
-    https://fur.man.humaninstrumentalityproject.org)
 
 ### See also
 
