@@ -225,13 +225,6 @@ build-doc-rst-pandoc:
 
 build-gh-pages:
 
-	make \
-	  build-doc
-	git \
-	  init \
-	    "build" \
-	    --initial-branch \
-	      "gh-pages" || \
 	git \
 	  clone \
 	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
@@ -239,6 +232,14 @@ build-gh-pages:
 	      "gh-pages" \
 	    "build" || \
 	true; \
+	git \
+	  init \
+	    "build" \
+	    --initial-branch \
+	      "gh-pages" || \
+	true; \
+	make \
+	  build-doc; \
 	git \
 	  -C \
 	    "build" \
